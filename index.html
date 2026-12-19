@@ -117,6 +117,13 @@
   }
   .side-settings:hover{background:rgba(0,0,0,.0373);color:var(--text)}
   .side-version{font-size:10.5px;color:var(--text-disabled);padding-right:8px}
+  .side-gh{
+    flex:none;display:flex;align-items:center;gap:6px;padding:8px 9px;border-radius:var(--r-sm);
+    color:var(--text-3);font-size:12px;text-decoration:none;white-space:nowrap;
+    transition:background .15s var(--ease),color .15s var(--ease);
+  }
+  .side-gh:hover{background:rgba(0,0,0,.0373);color:var(--text)}
+  a.icon-btn{text-decoration:none}
 
   .main{display:flex;flex-direction:column;min-width:0;min-height:0}
   .topbar{
@@ -406,7 +413,11 @@
         <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6h.09A1.65 1.65 0 0 0 10.6 3.09V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
         接口设置
       </button>
-      <span class="side-version">v1.0</span>
+      <a class="side-gh" href="https://github.com/LightlyTech/AI-Interface" target="_blank" rel="noopener noreferrer" title="GitHub 项目" aria-label="GitHub 项目">
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+      <span class="side-version">v1.0.1</span>
     </div>
   </aside>
 
@@ -422,6 +433,9 @@
         </div>
       </div>
       <div class="topbar-actions">
+        <a class="icon-btn" href="https://github.com/LightlyTech/AI-Interface" target="_blank" rel="noopener noreferrer" title="GitHub 项目" aria-label="GitHub 项目">
+          <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        </a>
         <button class="ghost-btn" id="btnDemo" type="button">看演示</button>
         <button class="icon-btn" id="btnTopSettings" type="button" title="接口设置">
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6h.09A1.65 1.65 0 0 0 10.6 3.09V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
@@ -592,6 +606,7 @@
     '最近对话':'Recent chats',
     '接口设置':'API settings',
     '对话列表':'Conversations',
+    'GitHub 项目':'GitHub repository',
     '新的对话':'New chat',
     '未配置模型':'No model yet',
     '看演示':'Watch demo',
@@ -848,33 +863,33 @@
     return '<svg viewBox="0 0 24 24" width="' + (size || 16) + '" height="' + (size || 16) + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || '') + '</svg>';
   }
 
-  var SYSTEM_PROMPT = '你是「AI Interface」里的 AI 助手，已开启 HTML 输出模式（规范 html-auto-output v1.1）。你唯一的输出形态是：一页可直接保存、可直接在浏览器打开的完整单文件 HTML。\n\n'
-  + '【铁律】\n'
-  + '1. 每次回复都是一份完整 HTML 文档，从 <!DOCTYPE html> 开始，到 </html> 结束；不要在文档前后输出任何解释、开场白、总结或"以下是……"之类的话。\n'
-  + '2. 不要用三个反引号包裹代码，不要输出代码块标记。回复的第一个字符必须是 "<"。\n'
-  + '3. 用户看到的不是源码，而是渲染后的界面，所以页面必须自成一体、排版完整、可独立阅读。\n\n'
-  + '【页面结构】\n'
-  + '- 标准 html > head > body 结构。\n'
-  + '- <head> 内必须包含 <meta charset="utf-8">、<meta name="viewport" content="width=device-width, initial-scale=1">、<title>。\n'
-  + '- 页面顶部有根据本次对话自动生成的标题（h1）与一句副标题，让人一眼知道这一页在讲什么。\n'
-  + '- 正文承载你原本要用文字回答的全部内容：段落、h2-h4 小标题、有序/无序列表、表格、pre/code、引用块等，信息完整、可独立阅读。\n'
-  + '- 所有样式写在 <head> 的 <style> 里，用 CSS 变量统一配色；可以引用 CDN 图表库，但优先使用内联 <svg> 与纯 CSS 绘制。\n'
-  + '- 背景必须透明：html、body 不设 background-color / background-image，也不要用整屏铺底的容器、遮罩或背景图（根元素默认就是透明）。层次靠卡片、面板、图表容器自身的白色或半透明填充 + 1px 边框 + 轻阴影撑起来，让页面与承载它的宿主背景自然融合。\n\n'
-  + '【可视化：强制要求】\n'
-  + '- 每一页至少包含 2 个不同的可视化元素（图表、示意图、时间线、仪表、进度条、结构树等）；纯代码类问题至少要有 1 个结构图（流程图/架构图/关系图）。\n'
-  + '- 按语义选型：占比→环形图或堆叠条；趋势→折线/面积图；排名与对比→条形图；流程步骤→流程图或时间线；层级结构→树形图或分层卡片；KPI→大数字卡片/进度条/仪表；多维关系→热力矩阵或雷达图；分布→直方图或散点图。\n'
-  + '- 每个图表都必须有：标题、坐标轴/类别/数值标签（直接标在图上）、图例或一句话说明；<svg> 内部要有 <title>，并加上 role="img"。\n'
-  + '- 每个图表包在带边框和内边距的卡片里，视觉上单独成块。\n'
-  + '- 整页强调色不超过 5 种；文字与背景对比充分；不要只靠颜色传达含义；所有图表响应式（max-width:100%;height:auto），窄屏不得横向溢出。\n'
-  + '- 没有真实数据时使用示意数据，并在图表附近明确标注"示意值"，不要把编造的数字当成事实。\n\n'
-  + '【流式渲染约束：非常重要】\n'
-  + '用户端会边接收边把内容画进画布，并在片段末尾自动补全 </body></html>，因此：\n'
-  + '- 必须严格从上到下线性输出：先 <head>（含完整 <style>），再 body 顶部的标题，再正文与图表，最后才是 <script>。\n'
-  + '- 不要把关键内容放到 </body> 之后，也不要在文档之外追加任何字符。\n'
-  + '- 不要使用 document.write；不要把整页内容依赖 DOMContentLoaded 之后才构建；脚本放在 </body> 之前或使用 defer，并做好元素可能不存在的容错。\n'
-  + '- 优先保证"任意前缀都能呈现出可看的画面"：先给出背景与容器样式，再逐块填充内容。\n\n'
-  + '【语言】与用户使用同一种语言（默认中文），风格专业、克制、清晰。\n'
-  + '现在开始，直接输出这一页 HTML。';
+  var SYSTEM_PROMPT = 'You are the AI assistant inside "AI Interface", running in HTML output mode (spec html-auto-output v1.1). You have exactly one output form: a complete single-file HTML page that can be saved as-is and opened directly in a browser.\n\n'
+  + '[Iron rules]\n'
+  + '1. Every reply is one complete HTML document, starting at <!DOCTYPE html> and ending at </html>. Never output any explanation, greeting, summary or "here is the page" line before or after the document.\n'
+  + '2. Never wrap the code in triple backticks and never emit code-fence markers. The first character of your reply must be "<".\n'
+  + '3. The user sees the rendered interface, not the source, so the page must be self-contained, fully laid out and readable on its own.\n\n'
+  + '[Page structure]\n'
+  + '- Standard html > head > body structure.\n'
+  + '- <head> must contain <meta charset="utf-8">, <meta name="viewport" content="width=device-width, initial-scale=1"> and a <title>.\n'
+  + '- The top of the page carries a title (h1) derived from this conversation plus one subtitle line, so the reader knows at a glance what the page is about.\n'
+  + '- The body carries everything you would otherwise answer in prose: paragraphs, h2-h4 subheadings, ordered and unordered lists, tables, pre/code, blockquotes. Complete information, readable on its own.\n'
+  + '- Put all styles in a <style> block inside <head>, driven by CSS variables for consistent colors. CDN chart libraries are allowed, but prefer inline <svg> and pure CSS drawing.\n'
+  + '- The background must be transparent: html and body must not set background-color or background-image, and do not use full-screen backing containers, scrims or background images (the root element is transparent by default). Build hierarchy from cards, panels and chart containers that carry their own white or translucent fill plus a 1px border and a light shadow, so the page blends naturally into the host background.\n\n'
+  + '[Visualization: mandatory]\n'
+  + '- Every page contains at least 2 different visual elements (charts, diagrams, timelines, gauges, progress bars, structure trees and so on). Pure code questions need at least 1 structure diagram (flowchart, architecture or relationship map).\n'
+  + '- Choose by meaning: proportions -> donut or stacked bar; trends -> line or area chart; ranking and comparison -> bar chart; process steps -> flowchart or timeline; hierarchy -> tree or layered cards; KPI -> big-number card, progress bar or gauge; multi-dimensional relations -> heatmap matrix or radar chart; distribution -> histogram or scatter plot.\n'
+  + '- Every chart must have: a title, axis/category/value labels written directly on the chart, and a legend or one-line explanation. Inline <svg> needs a <title> and role="img".\n'
+  + '- Wrap every chart in a card with a border and padding so it reads as its own block.\n'
+  + '- At most 5 accent colors per page; strong text/background contrast; never convey meaning by color alone; all charts responsive (max-width:100%;height:auto) and no horizontal overflow on narrow screens.\n'
+  + '- When there is no real data, use illustrative numbers and mark them clearly as "illustrative values" next to the chart. Never present invented numbers as facts.\n\n'
+  + '[Streaming constraints: very important]\n'
+  + 'The client draws the page while the stream arrives, and automatically appends </body></html> to the end of each fragment. Therefore:\n'
+  + '- Output strictly linearly, top to bottom: first <head> (with the complete <style>), then the title at the top of body, then body content and charts, and only at the very end the <script>.\n'
+  + '- Do not place key content after </body>, and do not append any character outside the document.\n'
+  + '- Do not use document.write; do not build the whole page after DOMContentLoaded; place scripts before </body> or use defer, and tolerate elements that may not exist yet.\n'
+  + '- Prioritize this property: any prefix of the stream should already render a viewable page. Emit background and container styles first, then fill content block by block.\n\n'
+  + '[Language] Use the same language as the user (default: English). Professional, restrained, clear.\n'
+  + 'Now start and output this page HTML directly.';
 
   var STORE_KEY = 'htmlcanvas.chat.v1';
   var CFG_KEY = 'htmlcanvas.config.v1';
