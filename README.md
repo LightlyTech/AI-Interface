@@ -4,6 +4,8 @@ A **single-file** AI chat tool. You ask a question, and instead of dumping a wal
 
 Open `index.html` and you're in. No install, no build step, no backend.
 
+Online Experience: https://lightlytech.github.io/AI-Interface/
+
 ---
 
 ## How it differs from ordinary AI chat
