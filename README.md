@@ -34,8 +34,3 @@ Each reply is a complete HTML page. It doesn't wait until the last token to show
 The output spec requires at least two visual elements per page — donut, line chart, bar chart, timeline, flow diagram, KPI cards, tree structure — chosen to fit the content: share of a whole becomes a donut, trends become a line, sequences become a timeline, hierarchy becomes a tree. Even a purely textual answer comes back with structure.
 
 
-
-
-## Output spec
-
-Page generation follows the rules in `html-auto-output-v1.1-Skill.md`: complete structure, styles kept together, transparent background, linear top-to-bottom output, sample data used only where it genuinely helps and always labeled as such. To change *what kind of page the AI should draw*, edit that spec — the main file doesn't need to change.
