@@ -2,6 +2,8 @@
 
 A **single-file** AI chat tool. You ask a question, and instead of dumping a wall of text, the AI builds **a page you can actually look at**: headings, charts, tables, timelines and diagrams already laid out — rendered while it is still being written, and downloadable as a standalone web page when it's done.
 
+** Important improvement: The issue of streaming incremental rendering has been resolved, allowing the page to be streamed and displayed as it is generated. **
+
 Open `index.html` and you're in. No install, no build step, no backend.
 
 Online Experience: https://lightlytech.github.io/AI-Interface/
