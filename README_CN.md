@@ -4,6 +4,8 @@
 
 打开 `index.html` 即可使用，无需安装、无需构建、无需后端。
 
+在线体验：https://lightlytech.github.io/AI-Interface/
+
 ---
 
 ## 它和普通 AI 聊天有什么不同
