@@ -14,7 +14,7 @@ Online Experience: https://lightlytech.github.io/AI-Interface/
 | --- | --- |
 | Answers are prose; charts live in your head | Every answer is a laid-out page with real charts and structure |
 | You read Markdown or raw code | You see the finished page; the source stays hidden |
-| Copy-paste to keep anything | One-click download to a standalone HTML file |
+| Copy-paste to keep anything | One-click download to a standalone file |
 | Nested scrollbars inside the page | No inner scrollbars — the whole page opens up |
 
 ---
@@ -23,7 +23,7 @@ Online Experience: https://lightlytech.github.io/AI-Interface/
 
 ### 1. Every answer is a page, built as it streams
 
-Each reply is a complete HTML page. It doesn't wait until the last token to show something — **it renders as it arrives**. The palette and skeleton appear first, then headings, conclusions and charts settle into place, so you watch a page take shape.
+Each reply is a complete page. It doesn't wait until the last token to show something — **it renders as it arrives**. The palette and skeleton appear first, then headings, conclusions and charts settle into place, so you watch a page take shape.
 
 - Missing closing tags are filled in automatically, so any mid-stream snapshot is a valid, openable document
 - No white box or empty frame flashes before content exists — the page expands only once there is something to show
