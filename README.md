@@ -31,9 +31,6 @@ Each reply is a complete HTML page. It doesn't wait until the last token to show
 
 The output spec requires at least two visual elements per page — donut, line chart, bar chart, timeline, flow diagram, KPI cards, tree structure — chosen to fit the content: share of a whole becomes a donut, trends become a line, sequences become a timeline, hierarchy becomes a tree. Even a purely textual answer comes back with structure.
 
-### 3. Download the finished page
-
-When a page finishes, a download icon appears at its bottom-right. One click saves that page as a standalone file — double-click to open it in any browser, send it to someone, or drop it on any static host.
 
 
 
